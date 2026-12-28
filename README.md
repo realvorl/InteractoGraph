@@ -31,6 +31,6 @@ Modify the [`updateHtml.js`](./cypress/e2e/0-mine/updateHtml.js) script to chang
 - Cypress.io for testing and automation
 - Google Charts for visualization
 
-## Support
+## Support 
 
 If you encounter any issues or have questions, please file an [issue](https://github.com/realvorl/InteractoGraph/issues/new) on the GitHub repository or join the [discussion](https://github.com/realvorl/InteractoGraph/discussions/new/choose).
